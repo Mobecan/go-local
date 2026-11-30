@@ -1,5 +1,5 @@
 ---
-name: local-agent-assessor
+name: go-local
 description: >
   Audits whether a real cloud-agent workflow can move to a local Qwen stack,
   inventories instructions and tools, designs paired Promptfoo evaluations,
@@ -8,7 +8,7 @@ description: >
   not for generic model recommendations or a single-answer benchmark.
 ---
 
-# Local Agent Assessor
+# Go Local
 
 Оценивай перенос конкретной задачи целиком, включая клиентский агент, инструменты, документы, память и итоговые изменения. Qwen и runtime выбираются по фактической установке. Одинаковый API не означает одинаковое поведение агента.
 
